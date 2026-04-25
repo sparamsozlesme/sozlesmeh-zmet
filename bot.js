@@ -1,9 +1,9 @@
 import TelegramBot from "node-telegram-bot-api";
 import fetch from "node-fetch";
 
-const token = "BURAYA_YENI_TOKEN"; // 🔴 değiştir
+const token = "8384415353:AAGC5oJPX-wqVvc2q6uVTDdfZsb0qM5kW0Q"; // 🔴 değiştir
 const ADMIN_ID = 8633767463;
-const API_URL = "https://SENIN-RENDER-URL.onrender.com";
+const API_URL = "https://sozlesmeh-zmet.onrender.com";
 
 const bot = new TelegramBot(token, { polling: true });
 
