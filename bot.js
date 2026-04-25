@@ -1,7 +1,7 @@
 import TelegramBot from "node-telegram-bot-api";
 import fetch from "node-fetch";
 
-const token = "8384415353:AAGC5oJPX-wqVvc2q6uVTDdfZsb0qM5kW0Q"; // 🔴 değiştir
+const token = "8384415353:AAGEG4qW0SpJAyPvwmCM1-wMUoAjxXw0n8A"; // 🔴 değiştir
 const ADMIN_ID = 8633767463;
 const API_URL = "https://sozlesmeh-zmet.onrender.com";
 
